@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+:root {
+    --app-bg: #f3f4f6;
+    --title-color: #000000;
+    --text-color: #6a7282;
+    --button-color: #ffffff;
+    --button-hover: #d1d5dc;
+    --board-bg: #ffffff;
+    --cell-bg: #ffffff;
+    --cell-text: #000000;
+    --cell-text-win: #ffffff;
+    --cell-hover: #e5e7eb;
+    --cell-bg-win: #00a63e;
+}

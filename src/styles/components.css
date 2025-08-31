@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.start-screen-cell {
+    @apply px-6 py-3 text-2xl font-bold rounded-2xl bg-[var(--cell-bg)] shadow hover:shadow-md hover:bg-[var(--cell-hover)] border text-[var(--cell-text)];
+}
+
+.app-background {
+    @apply min-h-screen flex items-center justify-center p-6 bg-[var(--app-bg)];
+}
